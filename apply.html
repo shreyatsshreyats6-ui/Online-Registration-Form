@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Application Form</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+<div class="box">
+  <h1>Internship Application Form</h1>
+  <form id="applyForm" action="submit.php" method="post">
+    <label>Full name <input type="text" name="name" id="name" required></label>
+    <label>Email <input type="email" name="email" required></label>
+    <label>Mobile <input type="text" name="phone" id="phone" required></label>
+    <label>Date of birth <input type="date" name="dob" required></label>
+    <label>Gender
+      <select name="gender" required>
+        <option value="">Select</option><option>Female</option><option>Male</option><option>Other</option>
+      </select>
+    </label>
+    <label>Course
+      <select name="course" required>
+        <option value="">Select</option><option>Computer Science</option><option>Information Science</option><option>Electronics</option>
+      </select>
+    </label>
+    <label>Address <textarea name="address" rows="3" required></textarea></label>
+    <p id="errors"></p>
+    <button type="submit">Submit application</button>
+  </form>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="form.js"></script>
+</body>
+</html>
